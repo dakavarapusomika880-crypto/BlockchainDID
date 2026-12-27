@@ -1,0 +1,74 @@
+
+.tracking {
+  padding: 50px 20px;
+  text-align: center;
+  background: #f4f7fb;
+  min-height: 400px;
+}
+
+.tracking h1 {
+  color: #172b4d;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.tracking p {
+  color: #555;
+}
+
+.track-box {
+  margin: 30px auto;
+}
+
+.track-box input {
+  padding: 13px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+  outline: none;
+}
+
+.track-box button {
+  padding: 13px 25px;
+  background: #16a085;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.track-box button:hover {
+  background: #117864;
+}
+
+.product-info {
+  background: white;
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #ddd;
+}
+
+.product-info h2 {
+  color: #172b4d;
+  margin-bottom: 20px;
+}
+
+.location {
+  background: #eaf5f3;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 8px;
+}
+
+.location h3 {
+  color: #117864;
+  margin-bottom: 10px;
+}
+
+.location span {
+  color: green;
+  font-weight: bold;
+}
